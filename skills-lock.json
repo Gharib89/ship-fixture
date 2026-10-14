@@ -17,10 +17,10 @@
     },
     "find-docs": {
       "source": "upstash/context7",
-      "ref": "522c4db4fa2e1e31f1b320f09fa8c8fab376987a",
+      "ref": "3131245817e9e40626d8f43ce85dabab09d4ff35",
       "sourceType": "github",
       "skillPath": "skills/find-docs/SKILL.md",
-      "computedHash": "96b36c1cfc6b40e5c1a54d9318d802f259781b21a536e5eb645565f8fefe4832"
+      "computedHash": "e4a9a707d8e5d575d166a175f2fec66e0a13de46597f7dbc910c735ccf01bb93"
     },
     "show-me": {
       "source": "humanlayer/skills",
