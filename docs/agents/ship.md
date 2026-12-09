@@ -37,7 +37,16 @@ docs/coding-standards.md
 
 ## Verification
 
-None.
+### ui-screenshot
+
+Proves: the calculator page in `ui/` shows the change.
+Applies when: the change touches `calc.sh` or `ui/`, whose results the page in `ui/index.html` shows.
+Run: `[ -z "${SHIP_SCREENSHOTS_DIR:-}" ] || cp ui/shot.png "$SHIP_SCREENSHOTS_DIR/calculator.png"`
+Needs: nothing beyond the checkout.
+Without it: blocked
+Also proven by CI: None.
+Claims to probe: None.
+Screenshots: The calculator page.
 
 ## Versioning and changelog
 
