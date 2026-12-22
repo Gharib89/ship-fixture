@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The test suite: one check per helper in calc.sh. Exit 0 all pass, 1 a failure.
+# The test suite: checks for every helper in calc.sh. Exit 0 all pass, 1 a failure.
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")" || exit 2
 . ./calc.sh
